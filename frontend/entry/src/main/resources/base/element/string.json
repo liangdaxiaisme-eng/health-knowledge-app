@@ -1,0 +1,12 @@
+{
+  "string": [
+    { "name": "app_name", "value": "健康科普" },
+    { "name": "login_title", "value": "登录" },
+    { "name": "register_title", "value": "注册" },
+    { "name": "home_title", "value": "健康知识" },
+    { "name": "favorites_title", "value": "我的收藏" },
+    { "name": "publish_title", "value": "发布知识" },
+    { "name": "admin_title", "value": "审核管理" },
+    { "name": "emergency_title", "value": "急救电话" }
+  ]
+}

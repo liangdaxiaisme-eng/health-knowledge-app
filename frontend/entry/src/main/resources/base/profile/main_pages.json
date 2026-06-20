@@ -1,0 +1,14 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Login",
+    "pages/Register",
+    "pages/Home",
+    "pages/Detail",
+    "pages/Favorites",
+    "pages/Publish",
+    "pages/AdminAudit",
+    "pages/Emergency",
+    "pages/MyKnowledge"
+  ]
+}

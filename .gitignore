@@ -1,0 +1,19 @@
+# IDE
+.idea/
+*.iml
+
+# Build artifacts
+backend/target/
+frontend/entry/build/
+frontend/entry/.preview/
+frontend/.hvigor/
+frontend/oh_modules/
+frontend/hvigor/
+
+# Local config
+frontend/local.properties
+*.lock
+
+# OS files
+.DS_Store
+Thumbs.db
